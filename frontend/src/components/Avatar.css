@@ -1,0 +1,49 @@
+/* frontend/src/components/Avatar.css */
+.avatar-root {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  user-select: none;
+  margin: 8px;
+}
+
+/* Size the SVG responsively */
+.avatar-svg {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* mouth states: control visibility via classes */
+.mouth .mouth-open {
+  opacity: 0;
+  transform-origin: center;
+  transition: opacity 80ms linear, transform 80ms linear;
+}
+.mouth.open .mouth-open {
+  opacity: 1;
+  transform: scaleY(1.0);
+}
+.mouth .mouth-closed {
+  opacity: 1;
+  transition: opacity 80ms linear;
+}
+.mouth.open .mouth-closed {
+  opacity: 0;
+}
+
+/* speaking badge */
+.avatar-badge {
+  margin-top: 6px;
+  padding: 4px 8px;
+  font-size: 12px;
+  border-radius: 999px;
+  background: rgba(255,255,255,0.08);
+  color: #fff;
+  backdrop-filter: blur(4px);
+}
+.avatar-badge.speaking {
+  background: linear-gradient(90deg,#ff7a7a,#ffb47a);
+  color: #220f0f;
+}

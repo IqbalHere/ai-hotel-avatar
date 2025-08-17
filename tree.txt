@@ -1,0 +1,62 @@
+AI Hotel Avatar/
+├─ backend/
+│  ├─ secrets/
+│  │  └─ gemini-prooo-e0a4b0335f36.json
+│  ├─ src/
+│  │  ├─ routes/
+│  │  │  ├─ admin.js
+│  │  │  └─ health.js
+│  │  ├─ services/
+│  │  │  ├─ llm-service.js
+│  │  │  ├─ sheets-service.js
+│  │  │  ├─ speech-service.js
+│  │  │  ├─ tts-service.js
+│  │  │  └─ websocket-handler.js
+│  │  ├─ utils/
+│  │  │  ├─ logger.js
+│  │  │  └─ validation.js
+│  │  └─ server.js
+│  ├─ .env
+│  ├─ package-lock.json
+│  ├─ package.json
+│  └─ test-simulate.js
+├─ docs/
+├─ frontend/
+│  ├─ public/
+│  │  ├─ models/
+│  │  └─ audio-processor.js
+│  ├─ src/
+│  │  ├─ components/
+│  │  │  ├─ AvatarScene.css
+│  │  │  ├─ AvatarScene.jsx
+│  │  │  ├─ ErrorBoundary.css
+│  │  │  ├─ ErrorBoundary.jsx
+│  │  │  ├─ StartOverlay.css
+│  │  │  ├─ StartOverlay.jsx
+│  │  │  ├─ TranscriptDisplay.css
+│  │  │  └─ TranscriptDisplay.jsx
+│  │  ├─ hooks/
+│  │  ├─ services/
+│  │  │  ├─ audio.js
+│  │  │  └─ websocket.js
+│  │  ├─ utils/
+│  │  │  └─ store.js
+│  │  ├─ App.css
+│  │  ├─ App.jsx
+│  │  ├─ main.jsx
+│  │  └─ speech.js
+│  ├─ .env
+│  ├─ .env.example
+│  ├─ DEPLOYMENT.md
+│  ├─ index.html
+│  ├─ package-lock.json
+│  ├─ package.json
+│  ├─ README.md
+│  └─ vite.config.js
+├─ infra/
+├─ .env
+├─ .env.example
+├─ PRD.md
+├─ prompt.md
+├─ README.md
+└─ tree.txt

@@ -1,0 +1,47 @@
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Build outputs
+dist/
+build/
+.cache/
+.parcel-cache/
+
+# IDE / OS
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Env and secrets
+.env
+.env.*
+*.env
+**/.env
+**/.env.*
+**/*.local
+**/*.secret
+
+# Backend secrets
+backend/secrets/**
+*.pem
+*.key
+*.crt
+*service-account*.json
+*credentials*.json
+*.p12
+
+# Coverage / reports
+coverage/
+.nyc_output/
+
+# Misc
+.vercel/
+.netlify/
+logs/
+*.log
+*.pid
